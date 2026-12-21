@@ -23,7 +23,7 @@ dependencies = [
   "pytest",
   "tqdm",
   "typer",
-  "platformdirs (>=4.3.7,<5.0.0)",
+  "platformdirs (>=4.16.0,<5.0.0)",
 ]
 
 [project.scripts]
